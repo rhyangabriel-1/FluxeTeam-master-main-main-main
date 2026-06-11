@@ -1,0 +1,151 @@
+/* PALETA DE CORES TOP:
+=============================================
+    Preto principal | Fundo/header | #171717
+=============================================
+    Grafite         | Cards/fundos | #232323 
+                    |  secundários |
+=============================================
+    Amarelo FLUXE   | Botões/      | #F4B400
+                    |    destaques |
+=============================================
+    Amarelo hover   | Interações   | #FFC933
+=============================================
+    Branco          | Texto        |
+                    |    principal | #FFFFFF
+=============================================
+    Cinza claro     | Inputs/cards | #F3F3F3
+=============================================
+    Cinza médio     | Bordas/textos| #A1A1A1 
+                    |  secundários |
+=============================================
+*/
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.logoSicapda {
+    width: 7%;
+}
+
+
+
+/* ── HEADER ── */
+.containerHeader {
+    display: flex;
+    width: 100vw;
+    height: 13vh;
+    background-color: #171717;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    color: white;
+}
+
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-shrink: 0;
+}
+
+.logoSicapda {
+    width: 15%;
+    height: auto;
+}
+
+.containerHeader h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.containerHeader h1 span {
+    color: #F4B400;
+}
+
+/* ── NAV ── */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    justify-content: center;
+}
+
+
+.nav-links a{
+    color: #ffffff;
+    background: #232323;
+    text-decoration: none;
+}
+
+/* Botão do Header */
+.containerBut {
+    padding: 1%;
+    border-radius: 10px;
+    border: none;
+    width: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F4B400;
+}
+
+.containerBut a {
+    color: #171717;
+    text-decoration: none;
+    font-weight: bold;
+    width: 100%;
+    font-size: 110%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4%;
+}
+
+.containerBut i {
+    font-size: 150%;
+    color: #171717;
+    
+}
+
+main {
+    position: relative;
+    overflow: hidden;
+}
+
+.circuloAmarelo {
+    position: absolute;
+
+    width: 20%;
+    height: 80%;
+
+    background-color: #F4B400;
+    border-radius: 50%;
+
+    left: -12vw;
+    top: 20vh;
+
+    z-index: -1;
+}
+
+.circuloAmarelo2 {
+    position: absolute;
+
+    width: 20%;
+    height: 40%;
+
+    background-color: #F4B400;
+    border-radius: 50%;
+    
+    right: 10%;
+    bottom: -10%;
+
+    z-index: -1;
+}

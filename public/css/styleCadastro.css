@@ -1,0 +1,49 @@
+* {
+    padding: 0;
+    margin: 0; /* Remove margens e espaçamentos padrões e define cálculo de tamanho mais preciso */
+    box-sizing: border-box;
+}
+
+.fundo { /* Define o fundo da página com degradê escuro e limita a altura da tela */
+    background: linear-gradient(45deg, #101010, #1f1f1f);
+    font-family: sans-serif;
+    max-height: 100vh;
+    overflow: hidden;
+}
+
+h2{ /* Estiliza o título */
+    color: #F4B400;
+    position: relative;
+    left: 50px;
+    top: 20px;
+}
+
+.containerCadastro { /* Container principal do cadastro centralizado em coluna */
+    
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50vw;
+}
+
+.formCadastro { /* Formulário organizado em coluna e centralizado */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    background-color: gray;
+}
+
+label{ /* Define largura do label */
+    width:99%;
+    background-color: blue;
+}
+input{ /* Estiliza os campos de entrada */
+    width: 100%;
+    height: 6vh;
+    border-radius: 10px;
+}
